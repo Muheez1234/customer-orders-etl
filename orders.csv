@@ -1,0 +1,12 @@
+order_id,customer,product,category,price,quantity,order_date
+1001,John,Laptop,Electronics,500000,2,2026-09-01
+1002,Mary,Phone,Electronics,200000,3,2026-09-02
+1003,David,Tablet,Electronics,150000,1,2026-09-03
+1004,Sarah,Office Chair,Furniture,85000,2,2026-09-04
+1005,Michael,Desk,Furniture,120000,1,2026-09-05
+1002,Mary,Phone,Electronics,200000,3,2026-09-02
+1006,Grace,Laptop,electronics,500000,1,2026-09-06
+1007,James,Desk,FURNITURE,120000,2,2026-09-07
+1008,Amina,Phone,Electronics,,2,2026-09-08
+1009,Peter,Tablet,Electronics,150000,,2026-09-09
+1010,Linda,Office Chair,Furniture,85000,3,2026-09-10
