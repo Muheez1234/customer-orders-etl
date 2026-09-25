@@ -88,3 +88,32 @@ customer_orders_etl/
 - Pipeline logging and debugging
 - Dependency management with `requirements.txt`
 - Version control with Git and GitHub
+
+## Power BI Dashboard
+
+The cleaned customer orders data was analyzed and visualized in Power BI to provide insights into sales performance, customer spending, product performance, and revenue trends.
+
+### Key Metrics
+- Total Revenue: ₦3.74M
+- Total Orders: 10
+- Average Order Value: ₦373.50K
+
+### Dashboard Features
+- Revenue by Product
+- Revenue by Category
+- Customer Spending Analysis
+- Revenue Trend Over Time
+- Interactive Category Slicer
+- DAX measures for business calculations and filter context
+
+### DAX Concepts Used
+- SUM
+- DISTINCTCOUNT
+- AVERAGE
+- CALCULATE
+- DIVIDE
+- REMOVEFILTERS
+
+### Dashboard Preview
+
+![Customer Orders Sales Dashboard](powerbi/customer_orders_dashboard.png)
