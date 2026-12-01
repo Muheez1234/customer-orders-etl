@@ -116,4 +116,4 @@ The cleaned customer orders data was analyzed and visualized in Power BI to prov
 
 ### Dashboard Preview
 
-![Customer Orders Sales Dashboard](powerbi/customer_orders_dashboard.png)
+![Customer Orders Dashboard](images/customer-orders-dashboard.png)
